@@ -17,7 +17,7 @@ Claude Code が日本語の文書に書き込む下書きを、会話から切�
 次のコマンドでインストールします。
 
 ```sh
-gh skill install 22mb/nagi --scope user
+gh skill install 22mb/nagi nagi --agent claude-code --scope user
 ```
 
 ## ライセンス
